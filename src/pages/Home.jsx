@@ -52,14 +52,15 @@ export default function Home() {
   return (
     <div className="wrap">
       <h1>
-        Need a new website, or a fix for your existing one? I've got you covered.
+        Need a new website, or a fix for your existing one? I've got you
+        covered.
       </h1>
       <p className="lede">
         I am an independent consultant helping small businesses just like you. I
         care about companies that need a little extra help to maintain or update
-        their website, or that need a simple site to start with. The job might be a
-        repair, a content change, a custom component, an API connection, or a
-        basic profile page. Whatever it is, I can help you with that.
+        their website, or that need a simple site to start with. The job might
+        be a repair, a content change, a custom component, an API connection, or
+        a basic profile page. Whatever it is, I can help you with that.
       </p>
 
       <section aria-labelledby="services-heading">
