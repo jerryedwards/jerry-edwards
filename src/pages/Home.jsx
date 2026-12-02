@@ -52,8 +52,9 @@ export default function Home() {
   return (
     <div className="wrap">
       <h1>
-        Need a new website, or a fix for your existing one? I've got you
-        covered.
+        Need a new website, or a fix for your existing one?
+        <br />
+        I've got you covered.
       </h1>
       <p className="lede">
         I am an independent consultant helping small businesses just like you. I
