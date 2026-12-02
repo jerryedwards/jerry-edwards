@@ -1,0 +1,306 @@
+:root {
+  --bg: #f4efe6;
+  --text: #1c1915;
+  --muted: #6b645c;
+  --accent: #9c4221;
+  --line: #ddd4c6;
+  --sans: "Instrument Sans", "Segoe UI", sans-serif;
+  color: var(--text);
+  background: var(--bg);
+  font-family: var(--sans);
+  font-size: 18px;
+  line-height: 1.6;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  background: var(--bg);
+  color: var(--text);
+}
+
+h1,
+h2,
+h3 {
+  font-family: var(--sans);
+  font-weight: 500;
+  letter-spacing: -0.03em;
+}
+
+h1 {
+  margin: 3.25rem 0 1.25rem;
+  font-size: clamp(2.75rem, 7vw, 4.5rem);
+  line-height: 1.05;
+  max-width: 16ch;
+}
+
+h2 {
+  margin: 0 0 0.75rem;
+  font-size: 1.85rem;
+  line-height: 1.15;
+}
+
+h3 {
+  margin: 0 0 0.2rem;
+  font-size: 1.45rem;
+  line-height: 1.2;
+}
+
+p {
+  margin: 0;
+}
+
+a {
+  color: var(--accent);
+}
+
+a:hover {
+  color: #7a3018;
+}
+
+.page {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+main {
+  flex: 1;
+}
+
+.wrap {
+  width: min(44rem, calc(100% - 3rem));
+  margin-inline: auto;
+}
+
+.site-header {
+  border-bottom: 1px solid var(--line);
+}
+
+.header-row {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 1.5rem;
+  padding: 1.25rem 0;
+}
+
+.wordmark {
+  font-family: var(--sans);
+  font-weight: 500;
+  font-size: 1.45rem;
+  line-height: 1;
+  color: var(--text);
+  text-decoration: none;
+}
+
+.wordmark:hover {
+  color: var(--accent);
+}
+
+nav {
+  display: flex;
+  gap: 1.25rem;
+}
+
+nav a {
+  color: var(--text);
+  text-decoration: none;
+  font-size: 0.95rem;
+}
+
+nav a[aria-current="page"] {
+  color: var(--accent);
+}
+
+.lede {
+  max-width: 38rem;
+  font-size: 1.15rem;
+  color: var(--text);
+}
+
+.section-label {
+  margin-top: 4rem;
+  font-family: var(--sans);
+  font-size: 0.8rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+.services {
+  list-style: none;
+  margin: 1rem 0 0;
+  padding: 0;
+  border-top: 1px solid var(--line);
+}
+
+.services li {
+  display: grid;
+  grid-template-columns: 3.5rem 1fr;
+  gap: 1rem;
+  padding: 1.35rem 0;
+  border-bottom: 1px solid var(--line);
+}
+
+.service-index {
+  padding-top: 0.35rem;
+  font-size: 0.85rem;
+  letter-spacing: 0.04em;
+  color: var(--muted);
+}
+
+.services p {
+  color: var(--muted);
+}
+
+.split {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2.5rem;
+  margin-top: 4rem;
+  padding-top: 2.5rem;
+  border-top: 1px solid var(--line);
+}
+
+.steps,
+.include {
+  margin: 0;
+  padding-left: 1.2rem;
+}
+
+.steps li,
+.include li {
+  margin: 0.4rem 0;
+}
+
+.steps li::marker,
+.include li::marker {
+  color: var(--accent);
+}
+
+.closing {
+  margin: 3.5rem 0 4.5rem;
+  font-family: var(--sans);
+  font-weight: 500;
+  font-size: 1.7rem;
+  line-height: 1.3;
+}
+
+.about {
+  display: grid;
+  grid-template-columns: 14rem 1fr;
+  gap: 2.5rem;
+  align-items: start;
+  margin: 0.5rem 0 4.5rem;
+}
+
+.portrait {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+  object-position: center 18%;
+}
+
+.about-body {
+  margin-top: 1.25rem;
+}
+
+.about-link {
+  margin-top: 1.75rem;
+  font-weight: 500;
+  font-size: 1.15rem;
+}
+
+.email-line {
+  margin: 2rem 0 3rem;
+}
+
+.email-line a {
+  font-family: var(--sans);
+  font-weight: 500;
+  font-size: clamp(1.8rem, 4vw, 2.6rem);
+  line-height: 1.15;
+  text-underline-offset: 0.12em;
+}
+
+.expect {
+  margin-top: 3.5rem;
+}
+
+.expect-note {
+  margin: 1.25rem 0 4.5rem;
+  max-width: 38rem;
+}
+
+.site-footer {
+  border-top: 1px solid var(--line);
+}
+
+.site-footer p {
+  padding: 1.25rem 0 1.75rem;
+  color: var(--muted);
+  font-size: 0.95rem;
+}
+
+@media (max-width: 640px) {
+  .wrap {
+    width: min(44rem, calc(100% - 2rem));
+  }
+
+  .header-row {
+    gap: 0.75rem;
+  }
+
+  .wordmark {
+    font-size: 1.15rem;
+    white-space: nowrap;
+  }
+
+  nav {
+    gap: 0.7rem;
+  }
+
+  nav a {
+    font-size: 0.9rem;
+  }
+
+  h1 {
+    margin-top: 2.25rem;
+  }
+
+  .services li,
+  .split {
+    grid-template-columns: 1fr;
+    gap: 0.35rem;
+  }
+
+  .about {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+
+  .portrait {
+    width: min(16rem, 100%);
+  }
+
+  .service-index {
+    padding-top: 0;
+  }
+
+  .split {
+    gap: 2rem;
+  }
+}
