@@ -32,6 +32,10 @@ const services = [
     title: "One-off pages, forms, and admin tweaks",
     detail: "A landing page, a form, or a small adjustment to an admin screen.",
   },
+  {
+    title: "New websites",
+    detail: "A small site or a basic profile page, like this one.",
+  },
 ];
 
 const steps = [
@@ -47,13 +51,15 @@ export default function Home() {
 
   return (
     <div className="wrap">
-      <h1>Fixes and small builds for websites that already exist.</h1>
+      <h1>
+        Need a new website, or a fix for your existing one? I've got you covered.
+      </h1>
       <p className="lede">
-        I am an independent consultant, helping small business, just like you. I
+        I am an independent consultant helping small businesses just like you. I
         care about companies that need a little extra help to maintain or update
-        their website. The job might be a repair, a content change, a custom
-        component, or an API connection. Whatever it is, I can help you with
-        that.
+        their website, or that need a simple site to start with. The job might be a
+        repair, a content change, a custom component, an API connection, or a
+        basic profile page. Whatever it is, I can help you with that.
       </p>
 
       <section aria-labelledby="services-heading">
@@ -80,9 +86,10 @@ export default function Home() {
           <h2 id="audience-heading">Who this is for</h2>
           <p>
             Individual small businesses that already have a website and need a
-            little extra help to maintain it or get something updated. You talk
-            to me directly. There is no team behind this, and the job can be as
-            small as one fix.
+            little extra help to maintain it or get something updated, or that
+            need a simple profile page to start with. You talk to me directly.
+            There is no team behind this, and the job can be as small as one
+            fix.
           </p>
         </div>
         <div>

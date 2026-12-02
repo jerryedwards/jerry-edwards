@@ -21,9 +21,9 @@ export default function About() {
             now living in Vancouver, BC, Canada.
           </p>
           <p className="about-body">
-            I have been building software since 2017, working across different
-            tech fields and sectors. A passion for problem solving and helping
-            people led me to become an independent consultant for small
+            I have been building and fixing software since 2017, working across
+            different tech fields and sectors. A passion for problem solving and
+            helping people led me to become an independent consultant for small
             companies that need website adjustments and custom, bespoke work.
           </p>
           <p className="about-link">
