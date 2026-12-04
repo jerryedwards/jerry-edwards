@@ -1,6 +1,5 @@
-import { useEffect } from "react";
 import { Link } from "react-router-dom";
-import { siteTitle } from "../config.js";
+import { usePageMeta } from "../usePageMeta.js";
 
 const services = [
   {
@@ -45,9 +44,7 @@ const steps = [
 ];
 
 export default function Home() {
-  useEffect(() => {
-    document.title = siteTitle;
-  }, []);
+  usePageMeta("/");
 
   return (
     <div className="wrap">

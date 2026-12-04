@@ -1,5 +1,5 @@
-import { useEffect } from "react";
 import { site } from "../config.js";
+import { usePageMeta } from "../usePageMeta.js";
 
 const include = [
   "Your company name",
@@ -18,10 +18,37 @@ const expect = [
   "A quote, if I already have everything I need to price it",
 ];
 
+const draft = [
+  "Hi Jerry,",
+  "",
+  ...include.flatMap((item) => [`${item}:`, ""]),
+]
+  .join("\r\n")
+  .trimEnd();
+
+function mailtoHref(email) {
+  const subject = encodeURIComponent("Website help");
+  const body = encodeURIComponent(draft);
+  return `mailto:${email}?subject=${subject}&body=${body}`;
+}
+
+function ArrowIcon() {
+  return (
+    <svg viewBox="0 0 20 20" aria-hidden="true" className="email-button-icon">
+      <path
+        d="M4 10h12M11 5l5 5-5 5"
+        fill="none"
+        stroke="currentColor"
+        strokeWidth="1.6"
+        strokeLinecap="round"
+        strokeLinejoin="round"
+      />
+    </svg>
+  );
+}
+
 export default function Contact() {
-  useEffect(() => {
-    document.title = `Contact — ${site.name}`;
-  }, []);
+  usePageMeta("/contact");
 
   return (
     <div className="wrap">
@@ -30,8 +57,11 @@ export default function Contact() {
         Email me directly. I work alone, so I read and reply to every message
         myself.
       </p>
-      <p className="email-line">
-        <a href={`mailto:${site.email}`}>{site.email}</a>
+      <p className="contact-actions">
+        <a className="email-button" href={mailtoHref(site.email)}>
+          {site.email}
+          <ArrowIcon />
+        </a>
       </p>
 
       <section aria-labelledby="include-heading">

@@ -1,21 +1,14 @@
-import { useEffect } from "react";
 import { site } from "../config.js";
+import { usePageMeta } from "../usePageMeta.js";
 
 export default function About() {
-  useEffect(() => {
-    document.title = `About — ${site.name}`;
-  }, []);
+  usePageMeta("/about");
 
   return (
-    <div className="wrap">
+    <div className="wrap about-wrap">
       <h1>About</h1>
       <div className="about">
-        <img
-          className="portrait"
-          src="/jerry-edwards.jpg"
-          alt="Jerry Edwards"
-        />
-        <div>
+        <div className="about-copy">
           <p className="lede">
             I am a focused and free-spirited person, originally from the UK and
             now living in Vancouver, BC, Canada.
@@ -32,6 +25,13 @@ export default function About() {
             </a>
           </p>
         </div>
+        <img
+          className="portrait"
+          src="/jerry-edwards.jpg"
+          alt="Jerry Edwards"
+          width={829}
+          height={1024}
+        />
       </div>
     </div>
   );
